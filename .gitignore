@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ==========================================
+# Liana Bot - Rahasia, Memori & File Besar
+# ==========================================
+token bot dc.txt
+knowledge/
+chroma_db/
+bot_state.json
+output.wav
+ffmpeg.exe
+VOICE DATA/
+dataset/
+scracth/
+*.wav
+*.pt
