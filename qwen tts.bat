@@ -1,0 +1,1 @@
+venv\Scripts\python -m pip install -U qwen-tts soundfile torch torchaudio
